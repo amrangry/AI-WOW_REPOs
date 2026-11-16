@@ -12,7 +12,7 @@ Fast, flexible 2D WebGL/WebGPU renderer for the web.
 
 **Tags:** `webgl` `webgpu` `2d` `renderer`
 
-### [Three.js](https://github.com/mrdoob/three.js) — ⭐ 117.9K
+### [Three.js](https://github.com/mrdoob/three.js) — ⭐ 118.6K
 
 JavaScript 3D library for WebGL.
 
@@ -20,7 +20,7 @@ JavaScript 3D library for WebGL.
 
 **Tags:** `webgl` `3d` `renderer`
 
-### [Konva](https://github.com/konvajs/konva) — ⭐ 14.9K
+### [Konva](https://github.com/konvajs/konva) — ⭐ 15K
 
 2D canvas library for desktop and mobile applications, ideal for interactive editors.
 
@@ -46,7 +46,7 @@ Vector graphics scripting framework running on top of HTML5 Canvas.
 
 ## Infinite Canvas & Design Tools
 
-### [Excalidraw](https://github.com/excalidraw/excalidraw) — ⭐ 135.4K
+### [Excalidraw](https://github.com/excalidraw/excalidraw) — ⭐ 135.8K
 
 Virtual whiteboard for sketching hand-drawn-like diagrams.
 
@@ -64,7 +64,7 @@ Infinite-canvas editor SDK and the tldraw whiteboard app.
 
 ## Motion & Animation
 
-### [Motion Canvas](https://github.com/motion-canvas/motion-canvas) — ⭐ 19.7K
+### [Motion Canvas](https://github.com/motion-canvas/motion-canvas) — ⭐ 20K
 
 Programmatic, typed, and interactive animation library for videos.
 
@@ -74,7 +74,7 @@ Programmatic, typed, and interactive animation library for videos.
 
 ## Image & Media Processing
 
-### [Sharp](https://github.com/lovell/sharp) — ⭐ 32.8K
+### [Sharp](https://github.com/lovell/sharp) — ⭐ 32.9K
 
 High-performance Node.js image processing (libvips).
 
