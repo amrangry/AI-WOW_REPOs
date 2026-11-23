@@ -4,7 +4,7 @@ Codecs, demuxers, players, and transcoding stacks. This is the multimedia plumbi
 
 ## Core Processing
 
-### [FFmpeg](https://github.com/FFmpeg/FFmpeg) — ⭐ 67.4K
+### [FFmpeg](https://github.com/FFmpeg/FFmpeg) — ⭐ 68.1K
 
 The de-facto standard for decoding, encoding, muxing, and filtering audio and video.
 
@@ -30,7 +30,7 @@ FFmpeg compiled to WebAssembly, running entirely in the browser.
 
 ## Players & Playback
 
-### [VLC](https://github.com/videolan/vlc) — ⭐ 20.5K
+### [VLC](https://github.com/videolan/vlc) — ⭐ 20.6K
 
 The legendary cross-platform media player and streaming engine (libVLC).
 
@@ -38,7 +38,7 @@ The legendary cross-platform media player and streaming engine (libVLC).
 
 **Tags:** `player` `libvlc` `c++`
 
-### [mpv](https://github.com/mpv-player/mpv) — ⭐ 38.1K
+### [mpv](https://github.com/mpv-player/mpv) — ⭐ 38.3K
 
 Minimalist, powerful, scriptable media player built on FFmpeg and libplacebo.
 
@@ -98,7 +98,7 @@ Convenient unified display of the most relevant technical and tag data for video
 
 ## Transcoding & Conversion
 
-### [HandBrake](https://github.com/HandBrake/HandBrake) — ⭐ 25K
+### [HandBrake](https://github.com/HandBrake/HandBrake) — ⭐ 25.1K
 
 Tool for converting video from nearly any format to a selection of modern, widely supported codecs.
 
