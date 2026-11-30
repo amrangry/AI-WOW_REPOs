@@ -4,7 +4,7 @@ Codecs, demuxers, players, and transcoding stacks. This is the multimedia plumbi
 
 ## Core Processing
 
-### [FFmpeg](https://github.com/FFmpeg/FFmpeg) — ⭐ 68.1K
+### [FFmpeg](https://github.com/FFmpeg/FFmpeg) — ⭐ 68.5K
 
 The de-facto standard for decoding, encoding, muxing, and filtering audio and video.
 
@@ -12,7 +12,7 @@ The de-facto standard for decoding, encoding, muxing, and filtering audio and vi
 
 **Tags:** `ffmpeg` `codecs` `transcoding`
 
-### [codexffmpeg](https://github.com/GyanD/codexffmpeg) — ⭐ 2.6K
+### [codexffmpeg](https://github.com/GyanD/codexffmpeg) — ⭐ 2.7K
 
 FFmpeg static builds for Windows (and helpers for other platforms).
 
@@ -30,7 +30,7 @@ FFmpeg compiled to WebAssembly, running entirely in the browser.
 
 ## Players & Playback
 
-### [VLC](https://github.com/videolan/vlc) — ⭐ 20.6K
+### [VLC](https://github.com/videolan/vlc) — ⭐ 20.7K
 
 The legendary cross-platform media player and streaming engine (libVLC).
 
@@ -38,7 +38,7 @@ The legendary cross-platform media player and streaming engine (libVLC).
 
 **Tags:** `player` `libvlc` `c++`
 
-### [mpv](https://github.com/mpv-player/mpv) — ⭐ 38.3K
+### [mpv](https://github.com/mpv-player/mpv) — ⭐ 38.4K
 
 Minimalist, powerful, scriptable media player built on FFmpeg and libplacebo.
 
@@ -46,7 +46,7 @@ Minimalist, powerful, scriptable media player built on FFmpeg and libplacebo.
 
 **Tags:** `player` `ffmpeg` `opengl` `libplacebo`
 
-### [video.js](https://github.com/videojs/video.js) — ⭐ 40.2K
+### [video.js](https://github.com/videojs/video.js) — ⭐ 40.3K
 
 Open-source HTML5 video player framework.
 
@@ -98,7 +98,7 @@ Convenient unified display of the most relevant technical and tag data for video
 
 ## Transcoding & Conversion
 
-### [HandBrake](https://github.com/HandBrake/HandBrake) — ⭐ 25.1K
+### [HandBrake](https://github.com/HandBrake/HandBrake) — ⭐ 25.2K
 
 Tool for converting video from nearly any format to a selection of modern, widely supported codecs.
 
