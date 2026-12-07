@@ -4,7 +4,7 @@ The backbone for a fast, safe, cross-platform core — mirroring OpenCut's move 
 
 ## Core Language & Tooling
 
-### [rust](https://github.com/rust-lang/rust) — ⭐ 122.6K
+### [rust](https://github.com/rust-lang/rust) — ⭐ 122.5K
 
 The Rust programming language and standard library.
 
@@ -12,7 +12,7 @@ The Rust programming language and standard library.
 
 **Tags:** `language` `compiler`
 
-### [serde](https://github.com/serde-rs/serde) — ⭐ 11.1K
+### [serde](https://github.com/serde-rs/serde) — ⭐ 11.2K
 
 Serialization framework for Rust.
 
@@ -20,7 +20,7 @@ Serialization framework for Rust.
 
 **Tags:** `serialization` `derive`
 
-### [tokio](https://github.com/tokio-rs/tokio) — ⭐ 33.8K
+### [tokio](https://github.com/tokio-rs/tokio) — ⭐ 34K
 
 Asynchronous runtime for Rust.
 
@@ -30,7 +30,7 @@ Asynchronous runtime for Rust.
 
 ## Cross-Platform Desktop Shell
 
-### [Tauri](https://github.com/tauri-apps/tauri) — ⭐ 113.3K
+### [Tauri](https://github.com/tauri-apps/tauri) — ⭐ 113.6K
 
 Framework for building tiny, fast, secure cross-platform desktop apps with a web frontend and a Rust backend.
 
@@ -48,7 +48,7 @@ Cross-platform, safe, native graphics library (WebGPU implementation in Rust).
 
 **Tags:** `graphics` `webgpu` `gpu`
 
-### [egui](https://github.com/emilk/egui) — ⭐ 32.6K
+### [egui](https://github.com/emilk/egui) — ⭐ 32.7K
 
 Immediate-mode GUI library for Rust.
 
@@ -64,7 +64,7 @@ Safe and rich Rust wrapper around the Vulkan graphics API.
 
 **Tags:** `graphics` `vulkan` `gpu`
 
-### [bevy](https://github.com/bevyengine/bevy) — ⭐ 50.1K
+### [bevy](https://github.com/bevyengine/bevy) — ⭐ 50.3K
 
 Refreshingly simple data-driven game engine built in Rust.
 
