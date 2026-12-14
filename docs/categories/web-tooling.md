@@ -12,7 +12,7 @@ Fast, flexible 2D WebGL/WebGPU renderer for the web.
 
 **Tags:** `webgl` `webgpu` `2d` `renderer`
 
-### [Three.js](https://github.com/mrdoob/three.js) — ⭐ 120.6K
+### [Three.js](https://github.com/mrdoob/three.js) — ⭐ 121.2K
 
 JavaScript 3D library for WebGL.
 
@@ -20,7 +20,7 @@ JavaScript 3D library for WebGL.
 
 **Tags:** `webgl` `3d` `renderer`
 
-### [Konva](https://github.com/konvajs/konva) — ⭐ 15.1K
+### [Konva](https://github.com/konvajs/konva) — ⭐ 15.2K
 
 2D canvas library for desktop and mobile applications, ideal for interactive editors.
 
@@ -36,7 +36,7 @@ JavaScript canvas library with an object model and full SVG parsing.
 
 **Tags:** `canvas` `objects` `svg`
 
-### [Paper.js](https://github.com/paperjs/paper.js) — ⭐ 15.2K
+### [Paper.js](https://github.com/paperjs/paper.js) — ⭐ 15.3K
 
 Vector graphics scripting framework running on top of HTML5 Canvas.
 
@@ -46,7 +46,7 @@ Vector graphics scripting framework running on top of HTML5 Canvas.
 
 ## Infinite Canvas & Design Tools
 
-### [Excalidraw](https://github.com/excalidraw/excalidraw) — ⭐ 137K
+### [Excalidraw](https://github.com/excalidraw/excalidraw) — ⭐ 137.4K
 
 Virtual whiteboard for sketching hand-drawn-like diagrams.
 
@@ -54,7 +54,7 @@ Virtual whiteboard for sketching hand-drawn-like diagrams.
 
 **Tags:** `whiteboard` `collaboration` `canvas`
 
-### [tldraw](https://github.com/tldraw/tldraw) — ⭐ 51.8K
+### [tldraw](https://github.com/tldraw/tldraw) — ⭐ 51.9K
 
 Infinite-canvas editor SDK and the tldraw whiteboard app.
 
@@ -64,7 +64,7 @@ Infinite-canvas editor SDK and the tldraw whiteboard app.
 
 ## Motion & Animation
 
-### [Motion Canvas](https://github.com/motion-canvas/motion-canvas) — ⭐ 20.8K
+### [Motion Canvas](https://github.com/motion-canvas/motion-canvas) — ⭐ 21K
 
 Programmatic, typed, and interactive animation library for videos.
 
