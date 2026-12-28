@@ -4,7 +4,7 @@ The backbone for a fast, safe, cross-platform core — mirroring OpenCut's move 
 
 ## Core Language & Tooling
 
-### [rust](https://github.com/rust-lang/rust) — ⭐ 121.9K
+### [rust](https://github.com/rust-lang/rust) — ⭐ 122.3K
 
 The Rust programming language and standard library.
 
@@ -12,7 +12,7 @@ The Rust programming language and standard library.
 
 **Tags:** `language` `compiler`
 
-### [serde](https://github.com/serde-rs/serde) — ⭐ 11.2K
+### [serde](https://github.com/serde-rs/serde) — ⭐ 11.3K
 
 Serialization framework for Rust.
 
@@ -20,7 +20,7 @@ Serialization framework for Rust.
 
 **Tags:** `serialization` `derive`
 
-### [tokio](https://github.com/tokio-rs/tokio) — ⭐ 34.1K
+### [tokio](https://github.com/tokio-rs/tokio) — ⭐ 34.3K
 
 Asynchronous runtime for Rust.
 
@@ -30,7 +30,7 @@ Asynchronous runtime for Rust.
 
 ## Cross-Platform Desktop Shell
 
-### [Tauri](https://github.com/tauri-apps/tauri) — ⭐ 113.9K
+### [Tauri](https://github.com/tauri-apps/tauri) — ⭐ 114.3K
 
 Framework for building tiny, fast, secure cross-platform desktop apps with a web frontend and a Rust backend.
 
@@ -40,7 +40,7 @@ Framework for building tiny, fast, secure cross-platform desktop apps with a web
 
 ## Graphics & GPU
 
-### [wgpu](https://github.com/gfx-rs/wgpu) — ⭐ 18.9K
+### [wgpu](https://github.com/gfx-rs/wgpu) — ⭐ 19K
 
 Cross-platform, safe, native graphics library (WebGPU implementation in Rust).
 
@@ -48,7 +48,7 @@ Cross-platform, safe, native graphics library (WebGPU implementation in Rust).
 
 **Tags:** `graphics` `webgpu` `gpu`
 
-### [egui](https://github.com/emilk/egui) — ⭐ 33K
+### [egui](https://github.com/emilk/egui) — ⭐ 33.1K
 
 Immediate-mode GUI library for Rust.
 
@@ -64,7 +64,7 @@ Safe and rich Rust wrapper around the Vulkan graphics API.
 
 **Tags:** `graphics` `vulkan` `gpu`
 
-### [bevy](https://github.com/bevyengine/bevy) — ⭐ 50.7K
+### [bevy](https://github.com/bevyengine/bevy) — ⭐ 50.9K
 
 Refreshingly simple data-driven game engine built in Rust.
 
@@ -82,7 +82,7 @@ Fast and safe AV1 encoder written in pure Rust.
 
 **Tags:** `av1` `encoder` `video`
 
-### [Symphonia](https://github.com/pdeljanov/Symphonia) — ⭐ 3.5K
+### [Symphonia](https://github.com/pdeljanov/Symphonia) — ⭐ 3.6K
 
 Pure Rust audio decoding and media demuxing library (AAC, FLAC, MP4, MKV, OGG, WAV, WebM, and more).
 
@@ -98,7 +98,7 @@ Pure Rust multimedia framework with demuxing, decoding, encoding, and filtering.
 
 **Tags:** `multimedia` `ffmpeg` `framework`
 
-### [rust-ffmpeg](https://github.com/zmwangx/rust-ffmpeg) — ⭐ 2K
+### [rust-ffmpeg](https://github.com/zmwangx/rust-ffmpeg) — ⭐ 2.1K
 
 Safe FFmpeg wrapper (ffmpeg-next) for Rust.
 

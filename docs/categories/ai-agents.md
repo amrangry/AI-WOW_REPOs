@@ -4,7 +4,7 @@ Agent frameworks, MCP, local inference, and security tooling — the layer that 
 
 ## Agent Skill Security
 
-### [SkillSpector](https://github.com/NVIDIA/SkillSpector) — ⭐ 30.2K
+### [SkillSpector](https://github.com/NVIDIA/SkillSpector) — ⭐ 30.9K
 
 NVIDIA's security scanner for AI agent skills — detects vulnerabilities, malicious patterns, and security risks before installing agent skills.
 
@@ -14,7 +14,7 @@ NVIDIA's security scanner for AI agent skills — detects vulnerabilities, malic
 
 ## Agent Frameworks
 
-### [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) — ⭐ 31.4K
+### [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) — ⭐ 31.6K
 
 OpenAI's official Python SDK for building agentic AI applications.
 
@@ -22,7 +22,7 @@ OpenAI's official Python SDK for building agentic AI applications.
 
 **Tags:** `agents` `openai` `sdk`
 
-### [LangChain](https://github.com/langchain-ai/langchain) — ⭐ 151K
+### [LangChain](https://github.com/langchain-ai/langchain) — ⭐ 151.3K
 
 Framework for developing applications powered by language models.
 
@@ -30,7 +30,7 @@ Framework for developing applications powered by language models.
 
 **Tags:** `llm` `framework` `tools`
 
-### [CrewAI](https://github.com/crewAIInc/crewAI) — ⭐ 62.1K
+### [CrewAI](https://github.com/crewAIInc/crewAI) — ⭐ 62.3K
 
 Framework for orchestrating role-playing, autonomous AI agents.
 
@@ -46,7 +46,7 @@ Microsoft framework for building multi-agent AI applications.
 
 **Tags:** `agents` `multi-agent` `microsoft`
 
-### [OpenHands](https://github.com/All-Hands-AI/OpenHands) — ⭐ 96K
+### [OpenHands](https://github.com/All-Hands-AI/OpenHands) — ⭐ 96.6K
 
 AI software development agents platform (formerly OpenDevin).
 
@@ -64,7 +64,7 @@ AI pair programming in your terminal.
 
 ## MCP (Model Context Protocol)
 
-### [servers](https://github.com/modelcontextprotocol/servers) — ⭐ 93.1K
+### [servers](https://github.com/modelcontextprotocol/servers) — ⭐ 93.3K
 
 Reference servers for the Model Context Protocol (MCP) — the open standard connecting AI to tools and data.
 
@@ -82,7 +82,7 @@ The MCP specification and documentation itself.
 
 ## Local Inference
 
-### [Ollama](https://github.com/ollama/ollama) — ⭐ 190.9K
+### [Ollama](https://github.com/ollama/ollama) — ⭐ 191.7K
 
 Run large language models locally.
 
@@ -92,7 +92,7 @@ Run large language models locally.
 
 ## Evaluation & Testing
 
-### [Promptfoo](https://github.com/promptfoo/promptfoo) — ⭐ 28.7K
+### [Promptfoo](https://github.com/promptfoo/promptfoo) — ⭐ 28.9K
 
 Test and evaluate LLM apps, prompts, and agents with red-teaming and CI integration.
 
